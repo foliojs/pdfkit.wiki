@@ -15,3 +15,10 @@ var doc = new PDFDocument({
   size: [200, 350] // a smaller document for small badge printers
 });
 ```
+
+You can also change the default margin
+```javascript
+var doc = new PDFDocument({
+  margin: 50 // defaults to 72, which is an inch on a 72 pixels per inch document
+});
+```
