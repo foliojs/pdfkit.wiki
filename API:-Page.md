@@ -3,3 +3,10 @@ Get a current page:
 doc.page
 ```
 
+# Properties
+
+`.width`
+`.height`
+`.margins`
+`.size:String`
+`.layout:String`
