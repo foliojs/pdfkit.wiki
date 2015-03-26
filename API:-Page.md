@@ -1,3 +1,5 @@
 Get a current page:
-```doc.page```
+```javascript
+doc.page
+```
 
