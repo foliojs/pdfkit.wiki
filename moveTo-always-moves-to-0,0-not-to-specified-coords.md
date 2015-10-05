@@ -1,0 +1,1 @@
+What's up with moveTo in combination with svg paths, they always seem to end up at 0,0, no matter what you enter into the moveTo command?
