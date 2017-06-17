@@ -20,4 +20,4 @@ This is how to compile PDFKit into a single `pdfkit.js` file for use in the brow
 
        node_modules\.bin\browserify --standalone PDFDocument --transform coffeeify --extension .coffee node_modules\pdfkit\lib\document.coffee > pdfkit.js
 
-7. Usually the compiled file can be found at C:\Users\user\pdfkit.js
+7. Usually the compiled file can be found at `C:\Users\user\pdfkit.js`.
