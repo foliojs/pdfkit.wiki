@@ -1,4 +1,4 @@
-This is how to compile PDFKit into a single `pdfkit.js` file for use in the browser with `<script>` tags. These instructions only work in Windows. It is probably similar in other operating systems.
+This is how to compile PDFKit into a single `pdfkit.js` file for use in the browser with `<script>` tags. These instructions are for Windows and OSX. It is probably similar in other operating systems.
 
 1. Install NodeJS from https://nodejs.org/en/download/.
 
@@ -18,6 +18,12 @@ This is how to compile PDFKit into a single `pdfkit.js` file for use in the brow
 
 6. Compile PDFKit into a single javascript file with Browserify:
 
+    For Windows:
+
        node_modules\.bin\browserify --standalone PDFDocument --transform coffeeify --extension .coffee node_modules\pdfkit\lib\document.coffee > pdfkit.js
+
+    For OSX:
+
+       node_modules/.bin/browserify --standalone PDFDocument --transform coffeeify --extension .coffee node_modules/pdfkit/lib/document.coffee > pdfkit.js
 
 7. Usually the compiled file can be found at `C:\Users\user\pdfkit.js`.
