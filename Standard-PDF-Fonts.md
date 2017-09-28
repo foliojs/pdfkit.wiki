@@ -1,7 +1,16 @@
 ```
+'Courier'
+'Courier-Bold'
+'Courier-Oblique'
+'Courier-BoldOblique'
+'Helvetica'
 'Helvetica-Bold'
 'Helvetica-Oblique'
-'Helvetica'
-
-// Unfinished list
+'Helvetica-BoldOblique'
+'Times-Roman'
+'Times-Bold'
+'Times-Italic'
+'Times-BoldItalic'
+'Symbol'
+'ZapfDingbats'
 ```
