@@ -4,9 +4,9 @@ This is how to compile PDFKit into a single `pdfkit.js` file for use in the brow
 
 2. Open command line (Windows+R).
 
-3. Install dependencies with NodeJS: 
+3. Install dependencies with NodeJS. Coffeeify version must be specified because PDFKit can't be compiled with the latest Coffeify / Coffeescript versions:
 
-       npm install browserify coffeeify brfs
+       npm install browserify brfs coffeeify@2.1.0
 
 4. - You can install the latest version from the official repository:
 
