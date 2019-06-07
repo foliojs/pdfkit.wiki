@@ -1,3 +1,5 @@
+> Starting form version 0.10, a standalone build (named `pdfkit.standalone.js`) is distributed in the package or in the release, so most of the time this procedure is not needed.
+
 This is how to compile PDFKit into a single `pdfkit.js` file for use in the browser with `<script>` tags. These instructions are for Windows and OSX. It is similar in other operating systems.
 
 1. Install NodeJS from https://nodejs.org/en/download/.
@@ -11,14 +13,6 @@ This is how to compile PDFKit into a single `pdfkit.js` file for use in the brow
 4. You can install the latest release:
    
        npm install pdfkit  
-
-   Or the latest version from the official repository:
-
-       npm install https://github.com/devongovett/pdfkit/tarball/master
-
-   Or you can use a specific Github branch: (replace USERNAME and BRANCHNAME)
-
-       npm install https://github.com/USERNAME/pdfkit/tarball/BRANCHNAME
 
 6. Compile PDFKit into a single javascript file with Browserify:
 
