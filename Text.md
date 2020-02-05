@@ -15,8 +15,8 @@ doc.text(text: String, x: Number, y: Number, options: Object)
 ```
 
 ```typescript
-doc.x = xCoordinate
-doc.y = yCoordinate
+doc.x = Number
+doc.y = Number
 doc.text(text: String, options: Object)
 ```
 
