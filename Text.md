@@ -14,6 +14,13 @@ doc.text(text: String, x: Number, y: Number)
 doc.text(text: String, x: Number, y: Number, options: Object)
 ```
 
+```typescript
+doc.x = xCoordinate
+doc.y = yCoordinate
+doc.text(text: String, options: Object)
+```
+
+
 ## Possible Options
 ```
 width: Number
