@@ -23,6 +23,6 @@ This is how to compile PDFKit into a single `pdfkit.js` file for use in the brow
 9. Optionally you can use `uglify-js` to get a smaller javascript file as output
 
        npm install uglify-js
-       npx browserify --standalone PDFDocument node_modules\pdfkit\js\pdfkit.js | npx uglify-js -cm > pdfkit.js
+       npx browserify --standalone PDFDocument node_modules\pdfkit\js\pdfkit.js | npx uglifyjs -cm > pdfkit.js
 
 **Note** when using PDFKit in the browser you will not have access to the local filesystem, so when adding images etc. to a PDF document you will need to fetch them via AJAX as an ArrayBuffer, otherwise you will get `fs.readFileSync is not a function` errors. An example of how to do this can be found [here](https://jsfiddle.net/rkolasie/6xxmLa38/).
