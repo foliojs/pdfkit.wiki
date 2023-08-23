@@ -25,4 +25,17 @@ This is how to compile PDFKit into a single `pdfkit.js` file for use in the brow
        npm install uglify-js
        npx browserify --standalone PDFDocument node_modules\pdfkit\js\pdfkit.js | npx uglifyjs -cm > pdfkit.js
 
+
+**To build on Linux (I tested on Ubuntu 23.04 Lunar Lobster), follow two extra steps before building **
+
+1. I had to npm install 'iconv-lite' module. Its a dependency actually. 
+   `npm install iconv-lite`
+   
+2. change the backslashes to forward slashes, I actually spent some time on this annoying bug tbh
+   `npx browserify --standalone PDFDocument node_modules/pdfkit/js/pdfkit.js > pdfkit.js`
+
+
+
 **Note** when using PDFKit in the browser you will not have access to the local filesystem, so when adding images etc. to a PDF document you will need to fetch them via AJAX as an ArrayBuffer, otherwise you will get `fs.readFileSync is not a function` errors. An example of how to do this can be found [here](https://jsfiddle.net/rkolasie/6xxmLa38/).
+
+
