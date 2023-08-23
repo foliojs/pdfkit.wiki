@@ -2,7 +2,7 @@
 
 This is how to compile PDFKit into a single `pdfkit.js` file for use in the browser with `<script>` tags. 
 
-**For Windows, and OSX **
+**For Windows, and OSX**
 
 1. Install NodeJS from https://nodejs.org/en/download/.
 
