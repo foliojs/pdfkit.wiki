@@ -1,4 +1,4 @@
- > to build on Linux (I tested on Ubuntu 23.04 Lunar Lobster), follow two extra steps before building 
+ To build on Linux (I tested on Ubuntu 23.04 Lunar Lobster), follow two extra steps before building 
 
 1. I had to npm install 'iconv-lite' module. Its a dependency actually. 
    > npm install iconv-lite
