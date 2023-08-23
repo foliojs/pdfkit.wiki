@@ -26,7 +26,7 @@ This is how to compile PDFKit into a single `pdfkit.js` file for use in the brow
        npx browserify --standalone PDFDocument node_modules\pdfkit\js\pdfkit.js | npx uglifyjs -cm > pdfkit.js
 
 
-**To build on Linux (I tested on Ubuntu 23.04 Lunar Lobster), follow two extra steps before building **
+**To build on Linux (I tested on Ubuntu 23.04 Lunar Lobster), follow two extra steps before building**
 
 1. I had to npm install 'iconv-lite' module. Its a dependency actually. 
    `npm install iconv-lite`
