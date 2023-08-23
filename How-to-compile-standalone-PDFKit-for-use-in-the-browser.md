@@ -1,6 +1,8 @@
 > Starting form version 0.10, a standalone build (named `pdfkit.standalone.js`) is distributed in the package or in the release, so most of the time this procedure is not needed.
 
-This is how to compile PDFKit into a single `pdfkit.js` file for use in the browser with `<script>` tags. These instructions are for Windows and OSX. It is similar in other operating systems.
+This is how to compile PDFKit into a single `pdfkit.js` file for use in the browser with `<script>` tags. 
+
+**For Windows, and OSX **
 
 1. Install NodeJS from https://nodejs.org/en/download/.
 
